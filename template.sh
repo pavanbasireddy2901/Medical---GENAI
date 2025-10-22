@@ -7,7 +7,7 @@ touch .env
 touch app.py
 touch setup.py
 touch research/trials.ipynb
-touch requirements
+touch requirements.txt
 
 
 
